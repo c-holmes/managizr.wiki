@@ -24,5 +24,6 @@ Notes: If you get events.js throw er; // Unhandled 'error' event, it's probably 
 * reducers handle the updating of state in our store 
 * reducers take in two things, the action (info about what happened) and a copy of current state
 
+
 **TODO**
 * Save Styles to a file instead of inline
