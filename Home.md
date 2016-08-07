@@ -23,7 +23,20 @@ Notes: If you get events.js throw er; // Unhandled 'error' event, it's probably 
 **Adding Reducers**
 * reducers handle the updating of state in our store 
 * reducers take in two things, the action (info about what happened) and a copy of current state
+* every reducer runs when an action is dispatched
 
+**Passing State in Redux**
+* Connect - injects data in whatever component you need it at
 
+**Using Pure Functions**
+* A Pure function is a predictable function
+* Take a copy of the state, make updates and return the new state
+
+**React Tips & Tricks**
+* To pass all props down to a component use the following JSX
+```
+<ProjectPanel {...this.props} />
+```
+* In order to use `this`
 **TODO**
 * Save Styles to a file instead of inline
