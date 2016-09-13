@@ -15,6 +15,7 @@ Notes: If you get events.js throw er; // Unhandled 'error' event, it's probably 
 
 **Adding a Store**
 * rather then holding our state in a component state, we hold our state in a store (one giant Object)
+* currently state is being imported from static data files, will need to switch this out for DynamoDB or MongoDB
 
 **Adding Actions & Action Creators**
 * action - something that happens in your application (add, edit, delete)
