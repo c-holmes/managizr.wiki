@@ -11,3 +11,4 @@ db.properties.insert(
    ]
 )
 ```
+*remove a collection - `db.collection.drop()`
