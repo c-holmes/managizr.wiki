@@ -4,3 +4,4 @@
 * The function called by the thunk middleware can return a value, that is passed on as the return value of the dispatch method.
 * In this case, we return a promise to wait for. This is not required by thunk middleware, but it is convenient for us.
 * In a real world app, you also want to catch any error in the network call.
+* More info on Asnyc Actions - http://redux.js.org/docs/advanced/AsyncActions.html
