@@ -5,3 +5,6 @@
 * In this case, we return a promise to wait for. This is not required by thunk middleware, but it is convenient for us.
 * In a real world app, you also want to catch any error in the network call.
 * More info on Asnyc Actions - http://redux.js.org/docs/advanced/AsyncActions.html
+
+##Mongoose Schema
+* schema has been set `strict:false` in the Project model. This adds support for large unstructured data streams (This allows the user to save whatever properties they need, no need to specify schema), .
