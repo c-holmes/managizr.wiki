@@ -8,3 +8,4 @@
 
 ##Mongoose Schema
 * Schema has been set `strict:false` in the Project model. This adds support for large unstructured data streams. This allows the user to save whatever properties they need, no need to specify schema.
+* TODO: Come up with a list of core properties that would be have schema specified 
