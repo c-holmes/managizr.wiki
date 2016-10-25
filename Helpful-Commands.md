@@ -12,4 +12,4 @@ db.properties.insert(
 )
 ```
 * remove a collection - `db.collection.drop()`
-* remove a obj - `db.collection.remove({"_id":ObjectID("45324389520ffd93")})`
+* remove a obj - `db.collection.remove({"_id":ID})`
