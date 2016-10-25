@@ -7,4 +7,4 @@
 * More info on Asnyc Actions - http://redux.js.org/docs/advanced/AsyncActions.html
 
 ##Mongoose Schema
-* schema has been set `strict:false` in the Project model. This adds support for large unstructured data streams (This allows the user to save whatever properties they need, no need to specify schema), .
+* Schema has been set `strict:false` in the Project model. This adds support for large unstructured data streams. This allows the user to save whatever properties they need, no need to specify schema.
