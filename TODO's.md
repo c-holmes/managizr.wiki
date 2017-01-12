@@ -1,7 +1,7 @@
 Current WIP
-* Update property & project to create _id on clientside.
-* Finish up property api calls
+* figure out why I can't edit then save properties that I created manually in the mongo shell
 * Fix order by function
+* Autogenerate slug
 
 Issues
 * Had to change up my initial way of posting a new project/property to mongo, initially the app would create a project obj clientside, which would add a publish date as a property of the project obj, then post this obj to mongodb. Once a sucessful post had occured and a _id created, the app would then get the _id from mongo and push to a new state. Issue here was that it wasn't actually pushing to state right away, that project would only get the _id once another get request was made. Read the below from a ReactGo comment on github, decided to just create _id clientside and send. 
