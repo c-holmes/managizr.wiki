@@ -5,9 +5,9 @@
 ```
 db.properties.insert(
    [
-     { slug : "name", name : "Name", type : "text", placeholder : "Enter A Project Title", order : "1"},
-     { slug : "developer", name : "Developer", type : "text", placeholder : "Enter A Developer", order : "2" },
-     { slug : "dateStart", name : "Start Date", type : "text", placeholder : "Enter A Starting Date", order : "3" }
+     { _id : "1484268136164", slug : "name", name : "Name", type : "text", placeholder : "Enter A Project Title", order : "1"},
+     { _id : "1484268136165", slug : "developer", name : "Developer", type : "text", placeholder : "Enter A Developer", order : "2" },
+     { _id : "1484268136166", slug : "dateStart", name : "Start Date", type : "text", placeholder : "Enter A Starting Date", order : "3" }
    ]
 )
 ```
