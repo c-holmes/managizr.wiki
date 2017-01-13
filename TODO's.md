@@ -1,5 +1,5 @@
 Current WIP
-* Fix order by function - not sorting correctly, I think instead of passing key, try passing _id, or passing both
+* Fix order by function - not sorting correctly, I think instead of passing key, try passing _id, or passing both (Main.js and PropertyList.js)
 * Autogenerate slug
 
 Issues
