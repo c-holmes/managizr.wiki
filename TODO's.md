@@ -1,6 +1,5 @@
 Current WIP
-* figure out why I can't edit then save properties that I created manually in the mongo shell
-* Fix order by function
+* Fix order by function - not sorting correctly, I think instead of passing key, try passing _id, or passing both
 * Autogenerate slug
 
 Issues
