@@ -1,5 +1,6 @@
 Current WIP
 * Fix order by function - not sorting correctly, issue is that we are sorting by object, should not use Object.keys to display actual properties or projects, because the sort order will always be limited to the order of the object keys. I was trying to order by array then pass that sorted array into an object, but chrome was auto sorting the object based off the numerical properties (i.e. I want {2:0,1:1,3:2} but it would auto sort to {1:1, 2:0, 3:2})
+* Look at how what's his face did it in the tutorial
 * Autogenerate slug
 
 Issues
