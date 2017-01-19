@@ -1,9 +1,8 @@
 Current WIP
-* Fix order by function - not sorting correctly, issue is that we are sorting by object, should not use Object.keys to display actual properties or projects, because the sort order will always be limited to the order of the object keys. I was trying to order by array then pass that sorted array into an object, but chrome was auto sorting the object based off the numerical properties (i.e. I want {2:0,1:1,3:2} but it would auto sort to {1:1, 2:0, 3:2})
-* Look at how what's his face did it in the tutorial
 * Autogenerate slug
 
 Issues
+* Fix order by function - not sorting correctly, issue is that we are sorting by object, should not use Object.keys to display actual properties or projects, because the sort order will always be limited to the order of the object keys. I was trying to order by array then pass that sorted array into an object, but chrome was auto sorting the object based off the numerical properties (i.e. I want {2:0,1:1,3:2} but it would auto sort to {1:1, 2:0, 3:2}). Ended up fixing it by just mapping the propertyOrderArray to the function.
 * Had to change up my initial way of posting a new project/property to mongo, initially the app would create a project obj clientside, which would add a publish date as a property of the project obj, then post this obj to mongodb. Once a sucessful post had occured and a _id created, the app would then get the _id from mongo and push to a new state. Issue here was that it wasn't actually pushing to state right away, that project would only get the _id once another get request was made. Read the below from a ReactGo comment on github, decided to just create _id clientside and send. 
 
 >We're going with the optimistic updates approach, so we create the id on the clientside -> send the request and update the view. Waiting for the server to respond with the mongodb _id generated will be a bad experience for the user imo.
