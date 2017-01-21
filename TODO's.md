@@ -1,8 +1,11 @@
 Current WIP
-* Autogenerate slug
+* create sign in screen
+ * create an account state <-
+ * add ability to create and delete account
+   * make it so a user cannot create an already created account
+ * transfer project and properties under account name
 
 Next on the docket
-* create sign in screen
 * oauth
 * creating different property types (select, radio, text, date)
 * make sure slug is unique (does it matter?)
