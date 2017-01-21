@@ -2,11 +2,15 @@ Current WIP
 * Autogenerate slug
 
 Next on the docket
+* create sign in screen
+* oauth
 * creating different property types (select, radio, text, date)
 * make sure slug is unique (does it matter?)
 * set order automatically
 * date picker
 * project list sortby date, sortby alphabet
+* filters
+* templates - starter properties and dummy projects, verified by occupation
 
 Issues
 * Fix order by function - not sorting correctly, issue is that we are sorting by object, should not use Object.keys to display actual properties or projects, because the sort order will always be limited to the order of the object keys. I was trying to order by array then pass that sorted array into an object, but chrome was auto sorting the object based off the numerical properties (i.e. I want {2:0,1:1,3:2} but it would auto sort to {1:1, 2:0, 3:2}). Ended up fixing it by just mapping the propertyOrderArray to the function.
