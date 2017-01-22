@@ -1,9 +1,8 @@
 Current WIP
-* create sign in screen
- * create an account state <-
- * add ability to create and delete account
+* add properties & projects to account state
+* add accounts as objs, so that they display by name not number
+* add ability delete account
    * make it so a user cannot create an already created account
- * transfer project and properties under account name
 
 Next on the docket
 * authentication in mongodb
