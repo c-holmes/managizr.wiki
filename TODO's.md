@@ -6,7 +6,7 @@ Current WIP
  * transfer project and properties under account name
 
 Next on the docket
-* oauth
+* authentication in mongodb
 * creating different property types (select, radio, text, date)
 * make sure slug is unique (does it matter?)
 * set order automatically
