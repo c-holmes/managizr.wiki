@@ -3,6 +3,7 @@ Current WIP
  * fiddle around with init get request, maybe we create two requests.
   * 1 to grab all available accounts & account ids (ideally without properties and projects)
   * 2 when account is selected, grab id and update state accordingly
+* Load property and project state from db after login. Grab from data from API refrencing ID.
   
 * add properties & projects to account state
 * add accounts as objs, so that they display by name not number
