@@ -10,8 +10,10 @@
 * Schema has been set `strict:false` in the Project model. This adds support for large unstructured data streams. This allows the user to save whatever properties they need, no need to specify schema.
 * TODO: Come up with a list of core properties that would be have schema specified 
 
-##State
+##Adding a New State Property
 * default state is called store.js, but to add to the default state, update reducers > index.js
+* also make sure to add in mapStateToProps function in App.js
+* Any state updates will need to be made through that state's reducer
 
 ##Accounts State
 * Accounts state is an array of all the managizer account objs. Each account obj has the props: id, email, projects, properties.
