@@ -1,4 +1,4 @@
-##Mongo Commands
+##Mongo Shell Commands
 * create a collection in a db - `db.createCollection("COLLECTION-NAME")`
 * insert data into collection - `db.collection.insert({DATA-HERE})`
 * insert multiple data objs into collection
@@ -13,3 +13,18 @@ db.properties.insert(
 ```
 * remove a collection - `db.collection.drop()`
 * remove a obj - `db.collection.remove({"_id":ID})`
+* update a obj in the shell
+```
+db.accounts.update(
+	{"email":"chris.holmes@gmail.com"},
+	{
+		$set: {
+			"properties" : [
+			  { slug : "name", name : "Name", type : "text", placeholder : "Enter A Project Title", order : "1"},
+			  { slug : "developer", name : "Developer", type : "text", placeholder : "Enter A Developer", order : "2" },
+			  { slug : "dateStart", name : "Start Date", type : "text", placeholder : "Enter A Starting Date", order : "3" }
+			]
+		}
+	}
+)
+```
