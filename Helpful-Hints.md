@@ -9,3 +9,10 @@
 ##Mongoose Schema
 * Schema has been set `strict:false` in the Project model. This adds support for large unstructured data streams. This allows the user to save whatever properties they need, no need to specify schema.
 * TODO: Come up with a list of core properties that would be have schema specified 
+
+##Accounts State
+* Accounts state is an array of all the managizer account objs. Each account obj has the props: id, email, projects, properties.
+* email is used to get the account id, which is then used to fetch that account's property & project state 
+
+##Project & Properties State
+* project and properties state is pulled from a db on signin using the fetchAccountData thunk
