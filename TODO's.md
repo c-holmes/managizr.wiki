@@ -1,7 +1,8 @@
 Current WIP
 * update all components & api http requests
- * current WIP - project post
+ * current WIP - project edit
 * add properties & projects to account state
+* require property & Project Schema
 * add accounts as objs, so that they display by name not number
 * add ability delete account
    * make it so a user cannot create an already created account
