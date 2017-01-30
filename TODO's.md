@@ -1,6 +1,6 @@
 Current WIP
 * update all components & api http requests
- * current WIP - project edit
+ * current WIP - property http methods
 * add properties & projects to account state
 * require property & Project Schema
 * add accounts as objs, so that they display by name not number
