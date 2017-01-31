@@ -1,6 +1,6 @@
 Current WIP
 * update all components & api http requests
- * current WIP - property http methods
+ * current WIP - find out why projects wont save
 * add properties & projects to account state
 * require property & Project Schema
 * add accounts as objs, so that they display by name not number
