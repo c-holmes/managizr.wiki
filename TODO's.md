@@ -1,4 +1,5 @@
 Current WIP
+* Issues saving a subdocument 
 * update all components & api http requests
  * current WIP - find out why projects wont save
 * add properties & projects to account state
