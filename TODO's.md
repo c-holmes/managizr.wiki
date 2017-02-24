@@ -1,10 +1,4 @@
 Current WIP
-* Issues saving a subdocument 
-* update all components & api http requests
- * current WIP - find out why projects wont save
-* add properties & projects to account state
-* require property & Project Schema
-* add accounts as objs, so that they display by name not number
 * add ability delete account
    * make it so a user cannot create an already created account
 
