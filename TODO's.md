@@ -7,6 +7,7 @@ Current WIP
    * make it so a user cannot create an already created account
 
 Next on the docket
+* Use Browser Internal Memory to save account and user name
 * authentication in mongodb
 * creating different property types (select, radio, text, date)
 * make sure slug is unique (does it matter?)
