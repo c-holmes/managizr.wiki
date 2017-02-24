@@ -1,4 +1,8 @@
 Current WIP
+* on refresh load current account state
+* create docker instance
+* git deploy hooks to digital ocean
+* editing order does not reflect correctly 
 * add ability delete account
    * make it so a user cannot create an already created account
 
