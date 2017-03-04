@@ -21,3 +21,22 @@
 
 ##Project & Properties State
 * project and properties state is pulled from a db on signin using the fetchAccountData thunk
+
+##Connecting Mongo Data to local Host(Mac) db files 
+```
+version: "2"
+services:
+  app:
+    build: .
+    ports:
+      - "7770:7770"
+    links:
+      - mongo
+  mongo:
+    image: mongo
+    volumes:
+      - /Users/chrisholmes/data/mongodb/db:/data/db
+    ports:
+      - "27017:27017"
+
+```
