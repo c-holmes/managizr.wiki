@@ -28,3 +28,9 @@ db.accounts.update(
 	}
 )
 ```
+
+###Docker Commands
+* `docker ps`
+ * shows running containers
+* `docker ps -a`
+ * shows all containers
