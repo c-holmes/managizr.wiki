@@ -1,4 +1,4 @@
-##Mongo Shell Commands
+###Mongo Shell Commands
 * create a collection in a db - `db.createCollection("COLLECTION-NAME")`
 * insert data into collection - `db.collection.insert({DATA-HERE})`
 * insert multiple data objs into collection
@@ -34,3 +34,5 @@ db.accounts.update(
  * shows running containers
 * `docker ps -a`
  * shows all containers
+* `docker-compose build` & `docker-compose up` (shorthand `docker-compose up --build`)
+ * 
