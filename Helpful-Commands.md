@@ -35,4 +35,6 @@ db.accounts.update(
 * `docker ps -a`
  * shows all containers
 * `docker-compose build` & `docker-compose up` (shorthand `docker-compose up --build`)
- * 
+ * build and run a docker-compose.yml file
+* `docker rmi $(docker images -f dangling=true -q)`
+ * removes all dangling images (non-tagged images)
