@@ -1,7 +1,7 @@
 ##Local Development
 ###Bootup Mongodb
 ```
-cd Users/chrisholmes/data/db
+cd /Users/chrisholmes/data/db
 sudo mongod
 ```
 
