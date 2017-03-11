@@ -8,7 +8,7 @@ sudo mongod
 ###Bootup Webpack
 In devServer.js make sure this line is not commented out
 ```
-mongoose.connect('mongodb://localhost/managizer'); 
+mongoose.connect('mongodb://localhost/managizr'); 
 ```
 Then Run `npm start`
 
