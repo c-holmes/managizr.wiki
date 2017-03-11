@@ -1,4 +1,4 @@
-##Local Development
+##Local Development Environment
 ###Bootup Mongodb
 ```
 cd /Users/chrisholmes/data/db
@@ -18,7 +18,7 @@ when mongodb is booted.
 mongo
 ```
 
-##Docker Development
+##Docker Development Environment
 In devServer.js make sure this line is not commented out
 ```
 mongoose.connect("mongodb://mongo:27017");
