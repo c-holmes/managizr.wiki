@@ -10,10 +10,7 @@ In devServer.js make sure this line is not commented out
 ```
 mongoose.connect('mongodb://localhost/managizer'); 
 ```
-Then Run
-```
-npm start
-```
+Then Run `npm start`
 
 ###Bootup MongoShell (not required)
 when mongodb is booted.
@@ -26,7 +23,4 @@ In devServer.js make sure this line is not commented out
 ```
 mongoose.connect("mongodb://mongo:27017");
 ```
-Then Run
-```
-docker-compose up --build
-```
+Then Run `docker-compose up --build`
