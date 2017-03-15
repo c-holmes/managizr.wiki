@@ -1,7 +1,4 @@
 Current WIP
-* on refresh load current account state
- * Done - But On Account Create Need to execute localStorage creation too
-* create docker instance
 * git deploy hooks to digital ocean
 * editing order does not reflect correctly 
 * add ability delete account
