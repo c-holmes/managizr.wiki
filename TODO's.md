@@ -1,10 +1,11 @@
 Current WIP
-* git deploy hooks to digital ocean
-* editing order does not reflect correctly 
-* add ability delete account
-   * make it so a user cannot create an already created account
+* Create a Select Type (nice select)
+* Create a Date Type (find a react datepicker)
+* Fix if nothing saved on initial account create, account doesn't work
+* Create ability to edit project order
 
 Next on the docket
+* git deploy hooks to digital ocean
 * Use Browser Internal Memory to save account and user name
 * authentication in mongodb
 * creating different property types (select, radio, text, date)
@@ -14,6 +15,11 @@ Next on the docket
 * project list sortby date, sortby alphabet
 * filters
 * templates - starter properties and dummy projects, verified by occupation
+* Account Settings Tab
+ * add ability delete account
+  * make it so a user cannot create an already created account
+* Create tracking tools per project
+ * Project Meta Data - Date Created, How Many Times Changed, ect.
 
 Issues
 * Couldn't delete an account's project, fixed by updating my Account schema to use Sub-document Schema for Projects.
