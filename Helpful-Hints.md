@@ -16,9 +16,7 @@
  * Using .findById() to save Accounts and Property Select Options
   * This is a huge performance bottle neck as the update takes a lot of time
 
- 
-
-Adding a New State Property
+## Adding a New State Property
 * default state is called store.js, but to add to the default state, update reducers > index.js
 * also make sure to add in mapStateToProps function in App.js
 * Any state updates will need to be made through that state's reducer
