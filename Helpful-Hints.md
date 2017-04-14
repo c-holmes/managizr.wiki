@@ -6,11 +6,19 @@
 * In a real world app, you also want to catch any error in the network call.
 * More info on Asnyc Actions - http://redux.js.org/docs/advanced/AsyncActions.html
 
-## Mongoose Schema
+## Mongoose
 * Schema has been set `strict:false` in the Project model. This adds support for large unstructured data streams. This allows the user to save whatever properties they need, no need to specify schema.
-* TODO: Come up with a list of core properties that would be have schema specified 
+* Saving Accounts, Properties, Projects, and Property Select Options
+ * Using .update() to save Properties & Projects
+  * Account.update({conditions},{update},{options},{callback})
+  * use $ to implicitly select the correct array key
+  * you can't use the $ operator more than once per key, that's we are using findById to save Property Select Options
+ * Using .findById() to save Accounts and Property Select Options
+  * This is a huge performance bottle neck as the update takes a lot of time
 
-##Adding a New State Property
+ 
+
+Adding a New State Property
 * default state is called store.js, but to add to the default state, update reducers > index.js
 * also make sure to add in mapStateToProps function in App.js
 * Any state updates will need to be made through that state's reducer
