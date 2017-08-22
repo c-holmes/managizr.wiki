@@ -43,3 +43,21 @@ Future ToDo's
 * create a better _id then a timestamp on the clientside
 * change all localhost refs to a variable and use window.location
 
+* auto add order
+* add icon set
+* update other sort options to sort and render out same as select Option (use obj instead of array)
+* make columns draggable
+* http://react-dnd.github.io/react-dnd/examples-sortable-simple.html
+* create admin toolbar
+* filter buttons on the left
+* Show all
+* Add Project
+* Show Statuses
+* acount settings on the left
+* full width
+* analytics
+* per property (ie sites in PRJDEV)
+* edit styling
+* hide duplication (grey out the other stuff)
+* Active Project, Complete Project List, TBD Project List
+
